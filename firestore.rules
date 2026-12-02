@@ -1,12 +1,13 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    function signedIn() { return request.auth != null; }
     function isAdmin() {
-      return signedIn() && request.auth.token.email == "bavsanghsolapur@gmail.com";
+      return request.auth != null
+        && request.auth.token.email == "bavsanghsolapur@gmail.com"
+        && request.auth.token.email_verified == true;
     }
-    // सर्व आर्थिक व सभासद डेटा फक्त निश्चित admin ईमेलला उपलब्ध.
-    // पदाधिकारी/ऑडिटर aggregate-only access सध्या सक्षम नाही; त्यासाठी स्वतंत्र सुरक्षित backend/role design आवश्यक.
+    // सध्या संपूर्ण डेटा फक्त मुख्य ॲडमिनला उपलब्ध.
+    // पदाधिकारी/ऑडिटरचे aggregate-only लॉगिन वेगळ्या सुरक्षित backend शिवाय सुरू करू नये.
     match /{document=**} {
       allow read, write: if isAdmin();
     }
