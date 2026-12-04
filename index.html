@@ -5,8 +5,8 @@
 <meta name="theme-color" content="#18334f"><title>श्री भुसार आडत व्यापारी संघ, सोलापूर</title>
 <link rel="manifest" href="./manifest.json"><link rel="stylesheet" href="./style.css">
 </head><body>
-<header><div><h1>श्री भुसार आडत व्यापारी संघ</h1><p>सोलापूर • व्यवस्थापन व हिशेब प्रणाली</p></div><div class="row"><button id="loginBtn">Google Login</button><button id="logoutBtn" class="hidden secondary">Logout</button></div></header>
+<header><div><h1>श्री भुसार आडत व्यापारी संघ</h1><p>सोलापूर • व्यवस्थापन व हिशेब प्रणाली</p></div><div class="row"><button id="loginBtn" type="button" onclick="if(window.startGoogleLogin){window.startGoogleLogin()}else{document.getElementById('status').textContent='ॲपची JavaScript फाइल लोड झालेली नाही. app.js फाइल तपासावी लागेल.'}">Google Login</button><button id="logoutBtn" class="hidden secondary">Logout</button></div></header>
 <div id="status" class="status">प्रवेश करण्यासाठी अधिकृत Google खात्याने Login करा.</div>
 <main id="app" class="hidden"><div class="toolbar"><label>आर्थिक वर्ष <select id="fySelect"></select></label><span class="muted">आर्थिक वर्ष: १ एप्रिल ते ३१ मार्च</span></div><nav id="tabs"></nav><section id="view"></section></main>
 <footer>संस्थेची अंतर्गत नोंद प्रणाली • डेटा Firebase मध्ये साठवला जातो</footer>
-<script type="module" src="./app.js"></script></body></html>
+<script>window.addEventListener("error",function(e){var s=document.getElementById("status");if(s)s.textContent="ॲप JavaScript त्रुटी: "+(e.message||"फाइल लोड झाली नाही");});window.addEventListener("unhandledrejection",function(e){var s=document.getElementById("status");if(s)s.textContent="ॲप त्रुटी: "+(e.reason&&e.reason.message||e.reason||"अज्ञात त्रुटी");});</script><script type="module" src="./app.js?v=20261204-2" onerror="document.getElementById('status').textContent='app.js फाइल लोड झाली नाही. GitHub मधील app.js तपासा.'"></script></body></html>
