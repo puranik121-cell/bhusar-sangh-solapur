@@ -1,1 +1,11 @@
-{"name":"श्री भुसार आडत व्यापारी संघ, सोलापूर","short_name":"भुसार संघ","start_url":"./index.html","scope":"./","display":"standalone","background_color":"#f7f4ec","theme_color":"#18334f","description":"संस्थेचे सभासद, पावत्या, खर्च व आर्थिक नोंदी व्यवस्थापन","icons":[]}
+{
+  "name": "श्री भुसार आडत व्यापारी संघ, सोलापूर",
+  "short_name": "भुसार संघ",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f4ec",
+  "theme_color": "#18334f",
+  "description": "संस्थेचे सभासद, पावत्या, खर्च व आर्थिक नोंदी व्यवस्थापन",
+  "icons": []
+}
